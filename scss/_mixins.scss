@@ -1,0 +1,60 @@
+@mixin purple-btn {
+  background: $purple;
+  padding: 24px;
+  border-radius: 12px;
+  border: 2px solid $purple;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 18px;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s all;
+  &:hover {
+    background: #fff;
+    color: $purple;
+  }
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+@mixin title {
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 48px;
+  color: $dark;
+}
+
+@mixin light-btn {
+  padding: 10px;
+  border-radius: 12px;
+  background: #f6f4ff;
+  border: none;
+  color: $purple;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  transition: 0.3s all;
+  &:hover {
+    background: #e8e6f2;
+  }
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+@mixin headline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  h2 {
+    @include title;
+  }
+  button {
+    @include light-btn;
+  }
+}

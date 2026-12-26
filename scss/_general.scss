@@ -1,0 +1,324 @@
+.promo {
+  padding-top: 32px;
+  padding-bottom: 120px;
+  background: url('../img/promo-bg.jpg') center center/cover no-repeat;
+  border-radius: 0 0 64px 64px;
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &__menu {
+      list-style: none;
+      display: flex;
+      gap: 48px;
+      li {
+        a {
+          font-size: 14px;
+          line-height: 20px;
+          color: #fff;
+          text-decoration: none;
+          opacity: 0.7;
+          transition: 0.3s all;
+          &:hover {
+            opacity: 1;
+          }
+        }
+      }
+    }
+    .header__user {
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      &-data {
+        text-align: right;
+      }
+      &-greeting {
+        font-size: 14px;
+        line-height: 20px;
+        opacity: 0.5;
+      }
+      &-name {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 20px;
+        text-transform: capitalize;
+      }
+      &-img {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      &-notification {
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 12px;
+        width: 12px;
+        background: red;
+        border-radius: 100%;
+        border: 1px solid #000;
+      }
+    }
+  }
+  & &__title {
+    margin-top: 184px;
+    text-align: center;
+    color: #fff;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 62px;
+  }
+  & &__btn {
+    @include purple-btn;
+    margin: auto;
+    margin-top: 32px;
+  }
+  & &__form {
+    margin: auto;
+    margin-top: 184px;
+    background: #fff;
+    // height: 88px;
+    // width: 1140px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px;
+    .form__item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px;
+      i {
+        color: $gold;
+        font-size: 20px;
+      }
+      &-label {
+        font-size: 14px;
+        line-height: 20px;
+        color: $gray;
+      }
+      &-text {
+        width: 100%;
+      }
+      &-input {
+        width: 100%;
+        border: none;
+        outline: none;
+        &::placeholder {
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+          color: $dark;
+        }
+      }
+    }
+    .form__btn {
+      @include purple-btn;
+      padding: 18px;
+    }
+  }
+}
+
+.popular {
+  padding-block: 120px;
+  & &__title {
+    @include title;
+  }
+  & &__content {
+    margin-top: 64px;
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    .popular__item {
+      &-text {
+        margin-top: 8px;
+      }
+      &-title {
+        font-weight: 500;
+        line-height: 24px;
+        color: $dark;
+      }
+      &-subtitle {
+        font-size: 14px;
+        line-height: 20px;
+        color: $gray;
+      }
+    }
+  }
+}
+
+.hotels {
+  padding-bottom: 120px;
+  & &__headline {
+    @include headline;
+  }
+  & &__content {
+    margin-top: 64px;
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    .hotels__item {
+      &-text {
+        margin-top: 10px;
+      }
+      &-title {
+        font-weight: 500;
+        line-height: 24px;
+        color: $dark;
+      }
+      &-info {
+        margin-top: 12px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      &-place {
+        font-size: 14px;
+        line-height: 20px;
+        color: $gray;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        i {
+          color: $purple;
+        }
+      }
+      &-rating {
+        display: flex;
+        color: $gold;
+      }
+    }
+  }
+}
+
+.travel {
+  padding-bottom: 120px;
+  & &__headline {
+    @include headline;
+  }
+  & &__content {
+    margin-top: 64px;
+    display: flex;
+    gap: 32px;
+    .travel__item {
+      width: 50%;
+      display: flex;
+      gap: 32px;
+      &-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      &-title {
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 36px;
+        color: $dark;
+      }
+      &-descr {
+        color: $gray;
+      }
+      &-info {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        font-size: 12px;
+        line-height: 16px;
+        color: $gray;
+      }
+    }
+  }
+}
+
+.footer {
+  background: #f9f9f9;
+  padding-block: 120px;
+  .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 64px;
+    .footer__item {
+      &-logo {
+        margin-bottom: 10px;
+      }
+      &-text {
+        font-size: 14px;
+        color: $gray;
+        text-decoration: none;
+      }
+      &-icons {
+        margin-top: 32px;
+        display: flex;
+        gap: 32px;
+        a {
+          font-size: 20px;
+          color: $purple;
+          text-decoration: none;
+        }
+      }
+      &-title {
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 28px;
+        color: $dark;
+        margin-bottom: 20px;
+      }
+      &-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      &-form {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 8px;
+        .form__item {
+          width: 100%;
+          display: flex;
+          align-items: center;
+          gap: 16px;
+          padding: 16px;
+          i {
+            color: $gold;
+            font-size: 20px;
+          }
+          &-label {
+            font-size: 14px;
+            line-height: 20px;
+            color: $gray;
+          }
+          &-text {
+            width: 100%;
+          }
+          &-input {
+            width: 100%;
+            border: none;
+            outline: none;
+            &::placeholder {
+              font-weight: 500;
+              font-size: 16px;
+              line-height: 24px;
+              color: $dark;
+            }
+          }
+        }
+        .form__btn {
+          @include purple-btn;
+          padding: 18px;
+        }
+      }
+      &:first-child {
+        max-width: 345.5px;
+      }
+      &:last-child {
+        max-width: 388px;
+      }
+    }
+  }
+}
